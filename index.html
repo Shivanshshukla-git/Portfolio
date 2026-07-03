@@ -5,38 +5,35 @@
         <meta name="author" content="Shivansh Shukla">
         <meta name="description" content="I'm building my portfolio webpage">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Portfolio Webpage</title>
+        <title>My Portfolio</title>
         <link rel="stylesheet" href="style.css">
-        <link rel="icon" href="portfolio-icon.png">
+        <link rel="icon" href="Image/portfolio-icon.png">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     </head>
     <body>
         <header>
-            <nav aria-label="primary-navigation" class="styling-nav">
+            <nav aria-label="primary-navigation">
                 <ul>
                     <li><a href="#intro-section">Home</a></li>
-                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#about-me">About</a></li>
                     <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">My Projects</a></li>
-                    <li class="square"><a href="#contact">Let's Talk</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Let's Talk</a></li>
                 </ul>
             </nav>
         </header>
         <main>
-            <div id="intro-section" class="wrapper">
-                <section class="two-column-layout">
-                    <div class="intro-div">
-                        <h1>Hi, I'm Shivansh Shukla</h1>
-                        <p class="bit-para">A Little Bit About Me -</p>
-                        <p>I'm a First Year <abbr title="Bachelor of Technology">B.Tech </abbr>Computer Science <br>Student.<br> Learning and exploring various things.</p>
-                    </div>
-                    <img src="me-avataar.jpeg" alt="An Avatar reflecting me" 
-                        width="500" height="500" class="pic-edit">
-                </section>
-            </div>
-            <section id="about-me" class="about-me">
+            <section id="intro-section" class="intro">
+                <div>
+                    <h1>Hi, I'm <span class="intro-span">Shivansh Shukla</span></h1>
+                    <p>I'm a First Year <abbr title="Bachelor of Technology">B.Tech </abbr>Computer Science Student. <span class="intro-span">Learning and exploring various things.</span></p>
+                </div>
+                <img src="Image/me-avataar.jpeg" alt="An Avatar reflecting me" 
+                    width="500" height="500" class="pic-edit">
+            </section>
+            <section id="about-me" class="about">
                 <h2>About Me</h2>
-                <p>I'm a First Year B.Tech CS Student studying in <abbr title="Malwa Institute of Technology">MIT</abbr> Indore.<br> Currently focusing on web development - learning HTML, CSS and JavaScript and building small projects from scratch.</p>
+                <p>I'm a First Year B.Tech CS Student studying in <abbr title="Malwa Institute of Technology">MIT</abbr> Indore. Currently focusing on web development - learning HTML, CSS and JavaScript and building small projects from scratch.</p>
                 <h3>In my free time I enjoy- </h3>
                 <ul>
                     <li>Reading Manga and light novels</li>
@@ -50,20 +47,19 @@
                 <h3>Currently Building With</h3>
                 <ul>
                     <li><strong>HTML5</strong>- Semantic markup, multi-page projects, forms</li>
-                    <li><strong>CSS3</strong>- Box model, Flexbox, Grid, Layouts, Responsive design</li>
+                    <li><strong>CSS3</strong>- Box model, Flexbox, Grid, grid-template-areas, CSS variables, transitions, animations, transforms, responsive design (mobile-first), media queries</li>
                     <li><strong>Git & Github</strong>- Version controlling everything I build, branching, pushing to remote repositories</li>
                 </ul>
                 <h3>Currently Learning</h3>
                 <ul>
                     <li><strong>JavaScript</strong>- Fundamentals, DOM Manipulation, events</li>
-                    <li><strong>Responsive Design</strong>- Mobile-First approach</li>
                 </ul>
             </section>
-            <div id="projects" class="two-classes">
-                <section class="two-column-layout"> 
+            <section id="projects" class="project-section">
+                <h2>My Projects</h2>
+                <div class="project"> 
+                    <h3>Pani Puri Webpage</h3>
                     <div>
-                        <h2>Projects</h2>
-                        <h3>My Pani Puri Shop</h3>
                         <ul>
                             <li>A multi-page website for a fictional food shop built with pure HTML5.</li>
                             <li>Features semantic markup, responsive images, forms, tables, and multi-page navigation.</li>
@@ -71,36 +67,48 @@
                         <a href="https://6a1596c34cab0a500d72874b--bright-fox-d270c5.netlify.app/" target="_blank"><strong>[Live Demo]</strong></a>
                         <a href="https://github.com/Shivanshshukla-git/HTML" target="_blank"><strong>[Source Code]</strong></a>
                     </div>
-                    <img src="pani-puri-webpage.png" alt="A pic of my working Pani Puri Webpage"
-                        width="780" height="460" loading="lazy">    
-                </section>
-            </div>    
+                    <img src="Image/pani-puri-webpage.png" alt="A pic of my working Pani Puri Webpage"
+                        width="600" height="450" loading="lazy">
+                </div>
+                <hr>
+                <div class="project">
+                    <h3>DeepWork – <span> A Productivity Landing Page</span></h3>
+                    <div>
+                        <ul>
+                            <li>A fictional SaaS landing page built with HTML5 and CSS3.</li>
+                            <li>Features responsive design, CSS animations, grid layouts, and pricing section.</li>
+                        </ul>
+                        <a href="https://deepwork-productivity.netlify.app/" target="_blank"><strong>[Live Demo]</strong></a>
+                        <a href="https://github.com/Shivanshshukla-git/Project1" target="_blank"><strong>[Source Code]</strong></a>
+                    </div>
+                    <img src="Image/DeepWork-screenshot.png" alt="A pic of working DeepWork landing page"
+                        width="600" height="600" loading="lazy">
+                </div>    
+            </section>    
             <section id="contact" class="talk">
                 <h2>Let's Talk</h2>
-                <p>Have a Question or want to connect? Fill out the form or Reach me on Linkedin.</p>
+                <p>Have a Question or want to connect? <span>Fill the form or Reach me on Linkedin</span></p>
                 <form action="https://httpbin.org/get" method="get">
                     <fieldset>
                         <legend>Send a Message</legend>
-                        <div class="form-div">
-                            <p>
-                                <label for="firstName">Name:</label>
-                                <input type="text" name="firstName" id="firstName" placeholder="Your Name" autocomplete="on" required autofocus>
-                            </p>
-                            <p>
-                                <label for="email">Email:</label>
-                                <input type="email" name="email" id="email" placeholder="xyz@gmail.com" required autocomplete="on">
-                            </p>
-                            <p>
-                                <label for="subject">Subject:</label>
-                                <select name="subject" id="select">
-                                    <option value="">Select Subject</option>
-                                    <option value="internship">Internship</option>
-                                    <option value="opportunity">Opportunity</option>
-                                    <option value="feedback">Feedback</option>
-                                    <option value="other">Other</option>
-                                </select>
-                            </p>
-                        </div>    
+                        <p>
+                            <label for="firstName">Name:</label>
+                            <input type="text" name="firstName" id="firstName" placeholder="Your Name" autocomplete="on" required autofocus>
+                        </p>
+                        <p>
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" id="email" placeholder="xyz@gmail.com" required autocomplete="on">
+                        </p>
+                        <p>
+                            <label for="subject">Subject:</label>
+                            <select name="subject" id="select">
+                                <option value="">Select Subject</option>
+                                <option value="internship">Internship</option>
+                                <option value="opportunity">Opportunity</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </p> 
                         <p class="your-msg">
                             <label for="note">Your Message:</label>
                             <textarea name="note" id="note" cols="30" rows="10" placeholder="Type Your Message here"></textarea>
@@ -114,17 +122,14 @@
                     <i class="fab fa-linkedin"></i>
                 </a>
                 </p>
-                <a href="#" class="back-to-top">⇧</a>
             </section>
         </main>
-        <footer id="follow-me" class="foot">
+        <footer>
+            <a href="#" class="back-to-top">↑</a>
             <div class="social-links">
                 <p>Follow me on 👉 
                     <a href="https://github.com/Shivanshshukla-git" target="_blank" class="git-style">
                         <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.youtube.com/@Tier3Build" target="_blank" class="yt-style">
-                        <i class="fab fa-youtube"></i>
                     </a>
                     <a href="https://www.instagram.com/tier3build?igsh=a3huZGk4am91bWo2" target="_blank" class="insta-style">
                         <i class="fab fa-instagram"></i>
@@ -132,7 +137,7 @@
                 </p>
             </div>
             <p class="copyright">
-                &copy; 2026 Shivansh Shukla. All Rights Reserved.
+                &copy; 2026 Shivansh Shukla. <span>All Rights Reserved.</span>
             </p>        
         </footer>
     </body>

@@ -1,314 +1,495 @@
-.styling-nav ul{
-    background-color: rgba(54, 36, 31, 0.185);
-    display: flex;
-    justify-content:center;
-    align-items: center;
-    gap: 8rem;
-    list-style: none;
-    margin-inline: 0.4rem;
-    padding-block: 1rem;
-    border-radius: 8px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.square{
-    background-color: rgba(27, 196, 202, 0.836);
-    padding:0.25rem 0.5rem;
-    border-radius: 5px;
+
+:root{
+    --WHITE: hsla(0, 0%, 100%, 0.684);
+    --TRANSFORM-LINK: scale(120%, 110%);
+    --TRANSITION-LINK: transform 0.2s ease-in-out;
 }
-.styling-nav a{
-    text-decoration: none;
-    color: #000;
-    font-size: 1.5rem;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+html{
+    scroll-behavior: smooth;
 }
-.styling-nav a:hover, .styling-nav a:focus-visible{
-    color: rgba(189, 64, 29, 0.89);;
-}
-.styling-nav{
-    position: fixed;
-    top: 0;
-    left:0;
-    width: 100%;
-    z-index: 100;
-}
-main{
-    padding-top: 100px;
-    max-inline-size: 1000px;
-    margin: auto;
-}
-.wrapper{
-    background-color: #ebdcdc3a;
-    border: 1px solid #e6dddd4b;
-    padding-block-start: 100px;
-    padding-inline: 60px;
-    border-radius: 25px;
-    margin-block-end: 0.5rem;
-}
-.two-column-layout{
-    display: grid;
-    grid-template-columns: 1fr;
-    background-color: rgba(202, 243, 243, 0.418);
-    border-radius: 10px;
-}
-@media (width>720px){
-    .two-column-layout{
-        grid-template-columns: 1fr 1fr;
-    }
-}
-@media (width<720px){
-    .styling-nav ul{
-        flex-wrap: wrap;
-        gap: 1.1rem;
-        justify-content: center;
-    }
-    .square{
-        margin-inline-start: 0;
-    }
-    main{
-        padding-inline: 1rem;
-    }
-    .wrapper{
-        padding-inline: 1rem;
-        padding-block-start: 1rem;
-    }
-    .form-div{
-        flex-direction: column;
-        gap: 1rem;
-    }
-}
-.pic-edit{
-    border-radius: 50%;
-}
-img{
-    display: block;
-    max-inline-size: 100%;
-    object-fit: cover;
-}
-.intro-div{
+body{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    padding-block: 0.5rem;
-}
-.intro-div>h1{
+    min-height: 100vh;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5rem;
+}
+header{
+    position: sticky;
+    text-align: center;
+    color: var(--WHITE);
+    top: 0;
+    z-index: 100;
+    background-image: linear-gradient(hsla(0, 0%, 0%, 0.759), hsla(0, 0%, 75%, 0.918));
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0.5rem;
+    flex-wrap: wrap;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding-block-end: 0.5rem;
+    padding-inline: 0.2rem;
+}
+nav a, nav a:visited{
+    color: var(--WHITE);
+    text-decoration: none;
+    transition: var(--TRANSITION-LINK)
+}
+nav ul a{
+    display: inline-block;
+}
+nav a:hover, nav a:focus{
+    transform: var(--TRANSFORM-LINK);
+    color: #000;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+}
+section{
+    scroll-margin-top: 6.5rem;
+    margin-block-end: 0.4rem;
+    width: calc(100% - 0.2rem);
+    margin-inline: auto;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.intro{
+    background-image: radial-gradient( hsla(180, 35%, 46%, 0.786), hsla(350, 41%, 62%, 0.655));
+    text-align: center;
+}
+.intro h1{
     font-size: 2.2rem;
-    padding-inline: 1.4rem;
+    margin-inline: auto;
+    margin-block: 1rem;
 }
-.bit-para{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 1.4rem;
-    padding-inline: 2rem;
-    font-weight: bold;
+.intro p{
+    font-size: 1.5rem;
+    line-height: 2.5rem;
+    margin-block-end: 1rem;
 }
-.intro-div>p{
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 1.2rem;
-    line-height: 1.6rem;
-    padding-inline: 2rem;
-}
-.intro-div>p>abbr{
+abbr{
     text-decoration: none;
 }
-.about-me{
-    background-color: rgba(214, 152, 152, 0.466);
-    padding: 1.6rem 1rem;
-    margin-block: 2rem;
+span{
+    white-space: nowrap;
+}
+.intro img{
+    border: 1px solid grey;
     border-radius: 25px;
+    margin-inline: auto;
+    margin-block-end: 0.1rem;    
 }
-.about-me ul{
-    list-style:disc;
-    list-style-position: outside;
+.intro-span{
+    color: hsla(0, 56%, 6%, 0.9);
 }
-.about-me ul li::marker, .skill-section ul li::marker, .two-classes ul li::marker{
-    color: rgba(26, 31, 20, 0.753);
+.about{
+    background-image: radial-gradient(hsla(350, 29%, 52%, 0.866), hsla(60, 44%, 81%, 0.904));
+    display: flex;
+    flex-direction: column;
 }
-.about-me h2{
+.about h2{
     font-size: 2rem;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color:rgba(33, 46, 70, 0.897) ;
+    margin-block: 1rem;
+    margin-inline: auto;
 }
-h2::before{
-    content: '→';
-    margin-inline-end: 0.5rem;
+.about p{
+    line-height: 2.3rem;
+    margin-block-end: 1rem;
+    padding-inline-start: 0.4rem;
 }
-h2{
-    padding-inline-start: 0.7rem;
+.about h3{
+    font-size: 1.6rem;
+    margin-block-end: 1rem;
 }
-.about-me p, .about-me li{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 1.2rem;
+.about ul li{
+    padding-block-end: 0.7rem;
+    list-style: none;
+    line-height: 2rem;
+    padding-inline-start: 0.5rem;
 }
-.about-me p{
-    padding-inline-start: 1.5rem;
-}
-.about-me>p>abbr{
-    text-decoration: none;
-}
-.about-me h3{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 1.3rem;
-    padding-inline-start: 1.2rem ;
+.about ul li::before{
+    content: '•';
+    padding-inline-end: 0.5rem;
+    color: hsla(0, 88%, 7%, 0.978);
 }
 .skill-section{
-    background-color:rgba(221, 218, 168, 0.726) ;
-    border-radius: 25px;
-    padding: 1.7rem ;
-    margin-block: 2rem ;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: radial-gradient(circle, hsla(0, 61%, 53%, 0.84), rgba(155, 95, 105, 0.621));
+    display: flex;
+    flex-direction: column;
 }
 .skill-section h2{
     font-size: 2rem;
-    color: rgba(39, 18, 18, 0.836);
+    margin-inline: auto;
+    margin-block: 1rem;
 }
 .skill-section h3{
-    font-size: 1.4rem;
-    padding-inline-start: 1.1rem;
+    font-size: 1.6rem;
+    margin-block-end: 0.8rem;
 }
-.skill-section h3::before, .about-me h3::before, .two-classes h3::before{
-    content: '–';
-    margin-inline-end:0.5rem;
+.skill-section strong{
+    font-size: 1.5rem;
 }
-.skill-section li{
-    font-size: 1.2rem;
-    list-style:square;
+.skill-section ul li{
+    padding-block-end: 0.7rem;
+    list-style: none;
+    line-height: 2.2rem;
+    padding-inline-start: 0.5rem;
 }
-.two-classes{
-    background-color: rgba(136, 204, 136, 0.664);
-    border-radius: 25px;
-    border: 1px hidden rgba(38, 51, 38, 0.856);
-    padding-inline: 0.2rem;
-    margin-block: 2rem;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+.skill-section ul li::before{
+    content: '•';
+    padding-inline-end: 0.5rem;
+    color: hsla(0, 88%, 7%, 0.978);
 }
-.two-classes h2{
+.project-section{
+    background-image: radial-gradient(circle, rgba(80, 169, 172, 0.796), hsla(2, 51%, 40%, 0.89));;
+    display: flex;
+    flex-direction: column;
+}
+.project-section h2{
     font-size: 2rem;
-    color: rgb(45, 27, 53);
-    padding-inline-start: 1.7rem;
+    margin-inline: auto;
+    margin-block: 1rem 0.5rem;
 }
-.two-classes h3{
-    font-size: 1.3rem;
-    padding-inline-start: 2rem;
+.project{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #000;
+    border-radius: 10px;
 }
-.two-classes ul li::marker{
-    list-style:circle;
+.project h3{
+    font-size: 1.6rem;
+    margin-inline: auto;
+    margin-block: 1rem;
 }
-.two-classes ul{
-    font-size: 1.2rem;
-    padding-inline-start: 3.4rem;
-    line-height: 2rem;
+.skill-section h3::before, .project-section h3::before{
+    content: '→';
+    padding: 0.3rem;
 }
-.two-classes a{
-    padding-inline-start: 3rem;
-    color: rgb(206, 75, 86);
+.project ul li{
+    padding-block-end: 0.7rem;
+    list-style: none;
+    line-height: 2.2rem;
+    padding-inline-start: 0.5rem;
+}
+.project ul li::before{
+    content: '•';
+    padding-inline-end: 0.5rem;
+    color: hsla(0, 88%, 7%, 0.978);
+}
+.project a, .project a:visited{
     text-decoration: none;
+    color: hsla(346, 68%, 40%, 0.937);
+    margin-inline: 0.6rem;
+    display: inline-block;
+    transition: var(--TRANSITION-LINK);
 }
-.two-classes a:hover, .two-classes a:focus-visible{
-    color: rgb(168, 10, 10);
+.project a:hover, .project a:focus{
+    transform: var(--TRANSFORM-LINK);
+    color: hsla(0, 62%, 50%, 0.922);
 }
-.two-classes a:active{
-    color: #000;
+.project img{
+    width: calc(100% - 0.5rem);
+    margin-inline: auto;
+    border-radius: 10px;
+    margin-block: 2rem 1rem;
+    height: auto;
 }
 .talk{
-    background-color: rgba(148, 113, 180, 0.37);
-    border-radius: 25px;
-    padding: 0.5rem 1.5rem 0.2rem;
-    margin-block: 2rem;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-image: radial-gradient(circle, hsla(0, 41%, 51%, 0.773), hsla(0, 6%, 69%, 0.836));
 }
 .talk h2{
     font-size: 2rem;
-    color: rgba(53, 27, 36, 0.973);
-    padding-inline-start: 0.3rem;
+    margin-inline: auto;
+    margin-block: 1.5rem 1rem;
 }
 .talk p{
-    font-size: 1.2rem;
+    line-height: 2.5rem;
+    margin-block-end: 1rem;
 }
-.talk legend{
-    font-size: 1.2rem;
+form legend{
+    font-size: 1.6rem;
+    margin-block-end: 1rem;
 }
-.form-div{
-    display: flex;
-    padding-inline-start: 3rem;
-    gap: 4rem;
+form input, form select, form textarea{
+    max-width: 10rem;
+    width: 100%;
+    height: 2rem;
+    margin-block: 0.8rem;
+    font-size: 1rem;
+}
+form p{
+    padding-inline-start: 0.8rem;
 }
 .your-msg{
     display: flex;
     flex-direction: column;
-    padding-inline-start: 3rem;
     gap: 0.5rem;
 }
 .your-msg label{
     position: static;
 }
-.your-msg>textarea{
+.your-msg textarea{
     width: 100%;
-    max-width: 500px;
+    max-width: 20rem;
+    height: 10rem;
 }
-.form-div>p>select{
-    padding-inline: 1.2rem;
-}
-.talk button{
-    margin-inline-start: 3rem;
-    margin-block-end: 0.6rem;
-    padding: 0.4rem 0.6rem;
+form button{
+    margin: 1rem;
+    padding: 0.5rem 1.2rem;
     color: rgb(37, 70, 59);
     border-color: rgb(38, 54, 54);
+    width: fit-content;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    transition: var(--TRANSITION-LINK);
 }
-.talk button:hover, .talk button:focus-visible{
-    color: rgb(52, 124, 124);
+form button:hover{
+    transform: var(--TRANSFORM-LINK);
 }
-.talk>.linkedin-cls{
+.talk>p{
+    padding-inline-start: 0.5rem;
+}
+.linkedin-link{
     line-height: 2rem;
     padding-inline-start:0.4rem;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
+    margin: 1rem 0.6rem;
 }
 .social-links a{
     font-size: 2.5rem;
     text-decoration: none;
     position: relative;
     top: 0.4rem;
+    display: inline-block;
+    transition: var(--TRANSITION-LINK);
 }
 .social-links a:hover{
     color: rgb(36, 37, 83);
+    transform: var(--TRANSFORM-LINK);
 }
 .linkedin-link a{
     color: rgba(31, 34, 41, 0.863);
     padding-inline-start: 0.4rem;
 }
-.foot{
-    background-color: rgba(180, 170, 155, 0.575);
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    border-radius: 15px;
+footer{
+    background-image: linear-gradient(hsla(350, 37%, 50%, 0.89), hsla(241, 46%, 40%, 0.788));
+    font-size: 1.6rem;
     text-align: center;
+    color: var(--WHITE);
 }
-.foot p{
-    font-size: 1.3rem;
+.back-to-top{
+    position: fixed;
+    bottom: 0.2rem;
+    right: 0.8rem;
+    text-decoration: none;
+    border: 3px solid #000;
+    border-radius: 50%;
+    padding: 0.5rem;
+    font-size: 1.8rem;
+    color: #000;
+}
+footer div{
+    margin-block: 0.6rem;
 }
 .copyright{
     padding: 1rem;
-}
-.git-style{
-    color: rgb(31, 18, 18);
-    padding-inline: 1rem; 
-}
-.yt-style{
-    color: red;
-    padding-inline: 1rem;
 }
 .insta-style{
     color: rgba(153, 16, 39, 0.89);
     padding-inline: 1rem;
 }
-.back-to-top {
-    position: fixed;
-    bottom: 2rem;
-    right: 4rem;
-    border-radius: 50%;
-    text-decoration: none;
-    border: 2px solid black;
-    font-size: 2.7rem;
-    color: rgb(24, 24, 32);
-    padding: 4px 10px;
-    z-index: 99;
-    background-color: rgba(39, 59, 54, 0.404);
+.git-style{
+    color: rgb(31, 18, 18);
+    padding-inline: 1rem; 
+}
+.intro div{
+    animation: slide-left 2.5s ease 0.2s 1 normal forwards;
+}
+.intro img{
+    animation: slide-right 2.5s ease 0.2s 1 normal forwards;
+}
+@keyframes slide-left {
+    from{
+        transform: translateX(-1000px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes slide-right {
+    from{
+        transform: translateX(1000px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/*MEDIA QUERIES*/
+
+@media screen and (min-width:576px) {
+    section{
+        scroll-margin-top: 3.2rem;
+    }
+    nav ul{
+        gap: 3rem;
+    }
+    .about p{
+        margin-inline: 0.4rem;
+    }
+}
+
+@media screen and (min-width:720px) {
+    nav ul{
+        gap: 4rem;
+    }
+    .intro{
+        display: grid;
+        grid-template-areas: 
+        "intro-div intro-img";
+        grid-template-columns: 1fr 1fr;
+    }
+    .intro div{
+        grid-area: intro-div;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .intro img{
+        grid-area: intro-img;
+        border-radius: 50%;
+        height: auto;
+        width: min(100%, 400px);
+    }
+    .intro h1{
+        margin-block: 2rem 1rem;
+        margin-inline: auto;
+    }   
+    .intro p{
+        font-size: 1.7rem;
+        margin: 1rem;
+    }
+    .project{
+        display: grid;
+        grid-template-areas: 
+        "h3 h3"
+        "project-div project-img";
+        overflow: hidden;
+    }
+    .project-section h2{
+        margin-block: 1.2rem;
+    }
+    .project h3{
+        grid-area: h3;
+        margin-inline: auto;
+    }
+    .project div{
+        grid-area: project-div;
+    }
+    .project img{
+        grid-area: project-img;
+        width: min(100%, 450px);
+        height: min(100%, 400px);
+        padding-block-end: 1.5rem;
+    }
+    main ul{
+        margin-inline-start: 0.5rem;
+        margin-block-start: 1.5rem;
+    }
+    main h3{
+        margin-inline-start: 0.4rem;
+    }
+    .project a{
+        margin-block: 1.5rem;
+    }
+    form label{
+        font-size: 1.6rem;
+    }
+    form input, form select, form textarea{
+        max-width: 20rem;
+        width: 100%;
+        height: 2.6rem;
+        font-size: 1.6rem;
+    }
+    .your-msg textarea{
+        max-width: 30rem;
+        height: 10rem;
+    }
+    form button{
+        font-size: 1.8rem;
+    }   
+    .talk p{
+        font-size: 1.8rem;
+    }
+    form legend{
+        font-size: 1.7rem;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    section{
+        width: min(100%, 1100px - 1rem);
+    }
+    nav ul{
+        gap: 6rem;
+    }
+    .project img{
+        padding-block-end: 1rem;
+    }
+}
+
+@media screen and (max-height:425px) and (min-aspect-ratio: 7/4){
+    .intro{
+        display: grid;
+        grid-template-areas: 
+        "intro-div intro-img";
+        grid-template-columns: 1fr;
+    }
+    .intro div{
+        grid-area: intro-div;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .intro img{
+        grid-area: intro-img;
+        border-radius: 50%;
+        height: auto;
+        width: min(100%, 400px);
+    }
+    .intro h1{
+        margin-block: 2rem 1rem;
+        margin-inline: auto;
+    }   
+    .intro p{
+        font-size: 1.7rem;
+        margin: 1rem;
+    }    
 }
