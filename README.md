@@ -31,4 +31,4 @@ My personal portfolio website built with pure HTML5 and CSS3.
 [View Live Site](https://shivanshshukla-portfolio.netlify.app/)
 
 ## Preview - 
-![Portfolio preview](Screenshot-portfolio.png)
+![Portfolio preview](Image/Screenshot-portfolio.png)
