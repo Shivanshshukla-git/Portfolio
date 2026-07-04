@@ -8,6 +8,7 @@
     --WHITE: hsla(0, 0%, 100%, 0.684);
     --TRANSFORM-LINK: scale(120%, 110%);
     --TRANSITION-LINK: transform 0.2s ease-in-out;
+    --BLACK: #000;
 }
 
 html{
@@ -31,7 +32,7 @@ header{
 nav{
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: center;
     padding: 0.5rem;
     flex-wrap: wrap;
 }
@@ -53,7 +54,7 @@ nav ul a{
 }
 nav a:hover, nav a:focus{
     transform: var(--TRANSFORM-LINK);
-    color: #000;
+    color: var(--BLACK);
 }
 main {
     display: flex;
@@ -89,7 +90,7 @@ img {
 abbr{
     text-decoration: none;
 }
-span{
+.intro-span{
     white-space: nowrap;
 }
 .intro img{
@@ -172,7 +173,7 @@ span{
 .project{
     display: flex;
     flex-direction: column;
-    border: 1px solid #000;
+    border: 1px solid var(--BLACK);
     border-radius: 10px;
 }
 .project h3{
@@ -212,6 +213,14 @@ span{
     border-radius: 10px;
     margin-block: 2rem 1rem;
     height: auto;
+}
+.about, .project-section, .skill-section, .talk{
+    padding: 1rem;
+}
+hr{
+    border: none;
+    border-top: 1px solid var(--BLACK);
+    margin-block: 1rem;
 }
 .talk{
     display: flex;
@@ -303,11 +312,11 @@ footer{
     bottom: 0.2rem;
     right: 0.8rem;
     text-decoration: none;
-    border: 3px solid #000;
+    border: 3px solid var(--BLACK);
     border-radius: 50%;
     padding: 0.5rem;
     font-size: 1.8rem;
-    color: #000;
+    color: var(--BLACK);
 }
 footer div{
     margin-block: 0.6rem;
@@ -415,7 +424,7 @@ footer div{
     .project img{
         grid-area: project-img;
         width: min(100%, 450px);
-        height: min(100%, 400px);
+        height: auto;
         padding-block-end: 1.5rem;
     }
     main ul{
@@ -454,7 +463,7 @@ footer div{
 
 @media screen and (min-width: 992px) {
     section{
-        width: min(100%, 1100px - 1rem);
+        width: min(100%, calc(1100px - 1rem));
     }
     nav ul{
         gap: 6rem;
@@ -469,7 +478,7 @@ footer div{
         display: grid;
         grid-template-areas: 
         "intro-div intro-img";
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
     }
     .intro div{
         grid-area: intro-div;
