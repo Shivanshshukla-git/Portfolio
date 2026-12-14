@@ -1,34 +1,48 @@
 # Shivansh Shukla - Portfolio
-My personal portfolio website built with pure HTML5 and CSS3.
+A clean, responsive developer portfolio built from scratch to showcase my projects, technical skills, and engineering progress. 
 
 ## About 
-- I'm a First-year B.Tech Computer Science student.
-- This is my First major project where I applied everything I learned about HTML and CSS until now.
+I'm a second-year B.Tech CS student building responsive and interactive websites using HTML, CSS, and JavaScript. This portfolio showcases the projects I’ve built while learning web development from scratch.
 
 ## Features 
-- Fully responsive design (mobile-friendly)
-- Clean and modern UI
-- Multi-section layout (Hero, About, Skills, Project, Contact)
-- Smooth navigation
-- Back to top button
-- About me
-- My projects
-- Contact form
+- Fully responsive design
+- Smooth scrolling navigation
+- Active nav link highlighting (Intersection Observer)
+- Mobile hamburger menu
+- Typing effect on intro
+- Staggered scroll reveal animations
+- Contact form with Formspree + validation
+- Back-to-top button
+
+## Projects Featured
+
+- **DeepWork** – Productivity landing page (HTML, CSS, JavaScript)
+- **Mini Projects** – GitHub Profile Explorer, Profile Forge, Todo List
 
 ## Technologies Used 
-- HTML5 (Semantic markup)
-- CSS3 (Flexbox, Grid, Responsive design)
+- HTML5
+- CSS3 (Flexbox, Grid, Custom Properties, Animations)
+- JavaScript (DOM, Events, Intersection Observer, Fetch API)
+- Formspree
+- Netlify
 - Font Awesome icons
 
 ## What I learned
-- Proper semantic HTML structure
-- CSS Flexbox and Grid for layouts
-- Responsive design (mobile-first)
-- Organizing code and deploying a website
-- Writing clean code
+- Building a complete multi-section portfolio
+- Using Intersection Observer for scroll-based interactions
+- Form handling and validation
+- handled form loading, error and success states
+- Writing cleaner and more maintainable CSS
+- Switched nav highlighting from scroll offsets to IntersectionObserver
+- Deploying a production-ready site
 
-## Live Demo - 
+## Live Demo 
 [View Live Site](https://shivanshshukla-portfolio.netlify.app/)
 
+## Author
+
+**Shivansh Shukla**  
+[GitHub](https://github.com/Shivanshshukla-git) · [LinkedIn](https://www.linkedin.com/in/shivansh-shukla-4ab238383)
+
 ## Preview - 
-![Portfolio preview](Image/Screenshot-portfolio.png)
+![Portfolio preview](Image/portfolio-working-screenshot.png)

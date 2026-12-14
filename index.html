@@ -13,12 +13,18 @@
     <body>
         <header>
             <nav aria-label="primary-navigation">
-                <ul>
+                <a href="#home">Shivansh Shukla</a>
+                 <button id="hamburger" class="hamburger" type="button" aria-label="menu" aria-expanded="false">
+                    <span class="span-first"></span>
+                    <span class="span-second"></span>
+                    <span class="span-third"></span>
+                </button>
+                <ul id="navLinks" class="navLinks">
                     <li><a href="#intro-section">Home</a></li>
                     <li><a href="#about-me">About</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Let's Talk</a></li>
+                    <li><a href="#contact">Let's Connect</a></li>
                 </ul>
             </nav>
         </header>
@@ -26,74 +32,93 @@
             <section id="intro-section" class="intro">
                 <div>
                     <h1>Hi, I'm <span class="intro-span">Shivansh Shukla</span></h1>
-                    <p>I'm a First Year <abbr title="Bachelor of Technology">B.Tech </abbr>Computer Science Student.<br> Learning and exploring various things.</p>
+                    <p class="role">B.Tech CS Student · <b>Frontend</b> Developer</p>
+                    <p>
+                        Second-year B.Tech Computer Science student focused on building responsive and interactive websites using HTML, CSS, and JavaScript. Currently strengthening fundamentals and learning React.
+                    </p>
                 </div>
                 <img src="Image/me-avataar.jpeg" alt="An Avatar reflecting me" 
                     width="500" height="500" class="pic-edit">
+                <div class="intro-btn">
+                    <a href="#projects" class="project-btn">View My Projects</a>
+                    <a href="https://github.com/Shivanshshukla-git/" target="_blank" class="git-profile-btn">GitHub Profile</a>
+                </div>
             </section>
             <section id="about-me" class="about">
                 <h2>About Me</h2>
-                <p>I'm a First Year B.Tech CS Student studying in <abbr title="Malwa Institute of Technology">MIT</abbr> Indore. Currently focusing on web development - learning HTML, CSS and JavaScript and building small projects from scratch.</p>
-                <h3>In my free time I enjoy- </h3>
+                <p>I'm a Second-year B.Tech CS student focused on building responsive, user-centric web applications. Rather than stopping at tutorials, I build projects from scratch to master clean DOM architecture, asynchronous APIs, and modern JavaScript- and I'm currently expanding into TypeScript and React.</p>
+                <h3>When I’m not coding, I enjoy: </h3>
                 <ul>
                     <li>Reading Manga and light novels</li>
                     <li>Playing badminton and chess</li>
-                    <li>Occasionally creating short-form content on youtube & Instagram where I document my learning journey</li>
-                    <li>Video Editing for my content creation</li>
+                    <li>Video Editing</li>
                 </ul>
             </section>
             <section id="skills" class="skill-section">
                 <h2>Skills</h2>
-                <h3>Currently Building With</h3>
-                <ul>
-                    <li><strong>HTML5</strong>- Semantic markup, multi-page projects, forms</li>
-                    <li><strong>CSS3</strong>- Box model, Flexbox, Grid, grid-template-areas, CSS variables, transitions, animations, transforms, responsive design (mobile-first), media queries</li>
-                    <li><strong>Git & Github</strong>- Version controlling everything I build, branching, pushing to remote repositories</li>
-                </ul>
-                <h3>Currently Learning</h3>
-                <ul>
-                    <li><strong>JavaScript</strong>- Fundamentals, DOM Manipulation, events</li>
-                </ul>
+                <div>
+                    <h3>What I can build?</h3>
+                    <div class="skill-card">
+                        <h4>Frontend & UI:</h4>
+                        <p>Semantic HTML5, CSS3 (Flexbox, Grid, Responsive Media Queries, CSS Variables, Animations)</p>
+                    </div>
+                    <div class="skill-card">
+                        <h4>JavaScript (ES6+):</h4>
+                        <p>DOM Manipulation, Event Delegation, Async/Await & Fetch API, OOP & Classes, ES Modules, localStorage, IntersectionObserver</p>
+                    </div>
+                    <div class="skill-card">
+                        <h4>Tools & Workflow:</h4>
+                        <p> Git & GitHub (Branching, Pull Requests, Documentation), Netlify Deployment, VS Code & Chrome DevTools.</p>
+                    </div>
+                </div>
+                <div class="skill-learning">
+                    <h3>What I'm Currently learning?</h3>
+                    <p>Building reusable, component-based user interfaces and managing dynamic application state cleanly with <b><i>React</i></b></p>
+                    <p>How to write type-safe JavaScript, catch runtime bugs during development, and build more scalable, maintainable web applications with <b><i>TypeScript</i></b></p>
+                </div>
             </section>
             <section id="projects" class="project-section">
                 <h2>My Projects</h2>
-                <div class="project"> 
-                    <h3>Pani Puri Webpage</h3>
-                    <div>
-                        <ul>
-                            <li>A multi-page website for a fictional food shop built with pure HTML5.</li>
-                            <li>Features semantic markup, responsive images, forms, tables, and multi-page navigation.</li>
-                        </ul>
-                        <a href="https://6a1596c34cab0a500d72874b--bright-fox-d270c5.netlify.app/" target="_blank"><strong>[Live Demo]</strong></a>
-                        <a href="https://github.com/Shivanshshukla-git/HTML" target="_blank"><strong>[Source Code]</strong></a>
-                    </div>
-                    <img src="Image/pani-puri-webpage.png" alt="A pic of my working Pani Puri Webpage"
-                        width="600" height="450" loading="lazy">
-                </div>
-                <hr>
                 <div class="project">
                     <h3>DeepWork – A Productivity Landing Page</h3>
-                    <div>
-                        <ul>
-                            <li>A fictional SaaS landing page built with HTML5 and CSS3.</li>
-                            <li>Features responsive design, CSS animations, grid layouts, and pricing section.</li>
-                        </ul>
-                        <a href="https://deepwork-productivity.netlify.app/" target="_blank"><strong>[Live Demo]</strong></a>
-                        <a href="https://github.com/Shivanshshukla-git/Project1" target="_blank"><strong>[Source Code]</strong></a>
+                    <p>A complete responsive landing page built with HTML, CSS, and JavaScript. Includes form handling with Fetch API, localStorage, scroll animations, and interactive navigation.</p>
+                    <div class="project-links">
+                        <a href="https://deepwork-productivity.netlify.app/" target="_blank"><strong>Live Demo</strong></a>
+                        <a href="https://github.com/Shivanshshukla-git/Project1" target="_blank"><strong>Source Code</strong></a>
                     </div>
-                    <img src="Image/DeepWork-screenshot.png" alt="A pic of working DeepWork landing page"
+                    <img src="Image/DeepWork-project-screenshot.png" alt="A pic of working DeepWork landing page"
                         width="600" height="600" loading="lazy">
+                </div>
+                <div class="mini-projects">
+                    <h3>Some of my recent mini-Projects are - </h3>
+                    <div class="mini-card">
+                        <h4>GitHub Profile Explorer</h4>
+                        <p>Fetches and displays GitHub user profiles using the Fetch API.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h4>Profile Forge</h4>
+                        <p>Creates and manages user profile cards with localStorage.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h4>Todo List</h4>
+                        <p>Task manager with localStorage persistence.</p>
+                    </div>
+                    <div class="mini-links">
+                        <a href="https://frontend-mini-builds.netlify.app/" target="_blank"><strong>Live Demo</strong></a>
+                        <a href="https://github.com/Shivanshshukla-git/mini-Projects" target="_blank"><strong>Source Code</strong></a>
+                    </div>
                 </div>    
             </section>    
             <section id="contact" class="talk">
-                <h2>Let's Talk</h2>
-                <p>Have a Question or want to connect? Fill the form or Reach me on Linkedin</p>
-                <form action="https://httpbin.org/get" method="get">
+                <h2>Let's Connect</h2>
+                <p>Have a Question or want to connect? Send an email or Reach me on Linkedin</p>
+                <form>
                     <fieldset>
-                        <legend>Send a Message</legend>
+                        <legend>Send the mail</legend>
+                        <input type="text" name="_gotcha" id="gotcha" class="hidden" tabindex="-1" autocomplete="off">
                         <p>
                             <label for="firstName">Name:</label>
-                            <input type="text" name="firstName" id="firstName" placeholder="Your Name" autocomplete="on" required autofocus>
+                            <input type="text" name="firstName" id="fullName" placeholder="Your Name" autocomplete="on" required>
                         </p>
                         <p>
                             <label for="email">Email:</label>
@@ -110,14 +135,17 @@
                             </select>
                         </p> 
                         <p class="your-msg">
-                            <label for="note">Your Message:</label>
+                            <label for="note">Your Message: </label>
                             <textarea name="note" id="note" cols="30" rows="10" placeholder="Type Your Message here"></textarea>
                         </p>
-                        <button type="submit">Submit</button>
-                        <button type="reset">Reset</button>
+                        <button type="submit" id="submit-btn" class="submit-btn">Submit</button>
+                        <button type="reset" id="reset-btn" class="reset-btn">Reset</button>
                     </fieldset>
                 </form>
-                <p class="linkedin-link social-links">I'm open to connecting with fellow developers and students. <br>
+
+                <div id="formMessage" class="form-message"></div>
+
+                <p class="linkedin-link">I'm open to connecting with fellow developers and students. <br>
                 Contact with me on Linkedin 👉<a href="https://www.linkedin.com/in/shivansh-shukla-4ab238383" target="_blank">
                     <i class="fab fa-linkedin"></i>
                 </a>
@@ -125,13 +153,13 @@
             </section>
         </main>
         <footer>
-            <a href="#" class="back-to-top">↑</a>
+            <a href="#" id="back-to-top" class="back-to-top">↑</a>
             <div class="social-links">
                 <p>Follow me on 👉 
                     <a href="https://github.com/Shivanshshukla-git" target="_blank" class="git-style">
                         <i class="fab fa-github"></i>
                     </a>
-                    <a href="https://www.instagram.com/tier3build?igsh=a3huZGk4am91bWo2" target="_blank" class="insta-style">
+                    <a href="https://www.instagram.com/shivansh__shuklaa?hvrq=a2drMDc0NHo3aHI0" target="_blank" class="insta-style">
                         <i class="fab fa-instagram"></i>
                     </a>
                 </p>
@@ -140,5 +168,7 @@
                 &copy; 2026 Shivansh Shukla. <span>All Rights Reserved.</span>
             </p>        
         </footer>
+
+        <script src="script.js"></script>
     </body>
 </html>
